@@ -1,0 +1,6 @@
+# Проверено на Python 3.14.5 (Windows 11). См. docs/VERSIONS.md
+Appium-Python-Client==6.7.12
+selenium==4.55.0
+pytest==9.2.0
+requests==2.34.2
+python-dotenv==1.2.4
